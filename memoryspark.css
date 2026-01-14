@@ -1,0 +1,48 @@
+*{
+    margin:0;
+    padding:0;
+    text-align:center;
+    
+    
+}
+
+body{
+   
+    font-family: Geneva, sans-serif;
+    background-color:rgb(197, 152, 96);
+    line-height:1.6;
+}
+
+section{
+    margin:2rem auto;
+    padding:2rem;
+    max-width:900px;
+}
+
+header{
+    background-color:aliceblue;
+    padding:1.5rem 3rem;
+    justify-content: space-between;
+    display:flex;
+    align-items:center;
+}
+
+button {
+    cursor:pointer;
+    padding:0.6rem 1.2rem;
+    border:none;
+    background-color:rgb(195, 173, 93);
+    border-radius:4px;
+    color:white;
+    margin:20px;
+
+}
+
+button:hover{
+    background-color:rgb(223, 216, 151);
+}
+
+.dark-mode{
+    background-color: #460e0e;
+    color: #4f4040;
+}
